@@ -20,7 +20,7 @@ const DELAY_BOTAO_VSL_SEGUNDOS = 3;
 // Quando o usuário apertar "voltar" no navegador ou clicar em liberar saque, será redirecionado para este link.
 // Este é o VALOR PADRÃO (fallback). Se o JSONBin abaixo estiver configurado,
 // o link será atualizado automaticamente pelo valor que estiver no bin.
-let LINK_CHECKOUT = "https://ambieenteseguro.site/f/hnpfyw4yzw";
+let LINK_CHECKOUT = "https://ambieenteseguro.site/f/rirbuzcu46";
 
 // =================================================================
 // 4. CHECKOUT DINÂMICO VIA JSONBIN (troque o checkout sem reenviar o site)
